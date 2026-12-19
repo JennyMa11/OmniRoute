@@ -20,16 +20,15 @@ OmniRoute sozlangan ulanishlarni bitta endpointda **birlashtiradi**. Hisob talab
 
 ### Takroriy, kalitsiz yoki cheksiz kirish
 
-Ushbu provayderlar tekshirilgan katalogda takrorlanuvchi, kalitsiz yoki yopilmagan erkin kirish yo'liga ega. “Qopqoqsiz” nashr etilgan token qopqog'i yo'qligini bildiradi; stavka, parallellik, hisob, mintaqaviy va siyosat cheklovlari hali ham amal qilishi mumkin:
+Ushbu provayderlar tekshirilgan katalogda takrorlanuvchi, kalitsiz yoki yopilmagan erkin kirish yo'liga ega. “Qopqilmagan” nashr etilgan token qopqog'i yo'q degan ma'noni anglatadi; stavka, parallellik, hisob, mintaqaviy va siyosat cheklovlari hali ham amal qilishi mumkin:
 
-| Provayder          | Modellar                                                                                        | Kvota                                                                                                                                   | Qanday ulanish kerak                                                                     |
-| ------------------ | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| **Kiro AI**        | Claude Sonnet 4.5, Haiku 4.5, DeepSeek V3.2 va boshqalar                                        | Tekshirilgan katalog 25K tokenli umumiy oylik pulni taxmin qiladi                                                                       | OAuth/account oqimi; ToS katalogda `avoid` bilan belgilangan                             |
-| **Changlanishlar** | Hozirgi kalitsiz modellar to'plami; ba'zi sobiq modellar to'xtatilgan yoki kalit talab qilinadi | Kalitsiz; eʼlon qilingan token qopqogʻi yoʻq                                                                                            | Kalitsiz modellar uchun provayder hisob ma'lumotlari yo'q                                |
-| **Logfare**        | kimi-k3, deepseek-v4-pro, glm-5.2, gpt-5.6-luna, minimax-m3 va boshqalar                        | Bepul API kaliti (stavkalar cheklanmagan, kartasiz);** har bir so'rov qayd qilinadi** tadqiqot uchun ( logfare.ai/consent da rad etish) | logfare.ai/register da tezkor kalit; ToS/privacy da logfare.ai/tos va logfare.ai/privacy |
-| **Cloudflare AI**  | Ishchilar AI katalogi                                                                           | Nashr qilingan foydalanish birliklaridan ~ 23M tokens/month tekshirilgan pul baholari (katalog tekshirilgan 2026-11-23)                 | Cloudflare hisobi va API hisob ma'lumotlari                                              |
-| **Gemini**         | Gemini Flash oilasi                                                                             | O'zgaruvchan project/model stavkalari chegaralari; sarlavhaga qat'iy oylik token granti kiritilmagan                                    | Google AI Studio API kaliti; loyihaning faol chegaralarini tekshiring                    |
-| **Groq**           | Llama, GPT-OSS va Qwen modellari                                                                | Tekshiruvdan o'tgan pul hisoblari ~ 24M tokens/month (har bir model uchun 4 ta kattalik, katalog tekshirilgan 2026-11-23)               | Groq API kaliti; tarif cheklovlari qo'llaniladi                                          |
+| Provayder          | Modellar                                                                                        | Kvota                                                                                                                     | Qanday ulanish kerak                                                  |
+| ------------------ | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| **Kiro AI**        | Claude Sonnet 4.5, Haiku 4.5, DeepSeek V3.2 va boshqalar                                        | Tekshirilgan katalog 25K tokenli umumiy oylik pulni taxmin qiladi                                                         | OAuth/account oqimi; ToS katalogda `avoid` bilan belgilangan          |
+| **Changlanishlar** | Hozirgi kalitsiz modellar to'plami; ba'zi sobiq modellar to'xtatilgan yoki kalit talab qilinadi | Kalitsiz; eʼlon qilingan token qopqogʻi yoʻq                                                                              | Kalitsiz modellar uchun provayder hisob ma'lumotlari yo'q             |
+| **Cloudflare AI**  | Ishchilar AI katalogi                                                                           | Nashr qilingan foydalanish birliklaridan ~ 23M tokens/month tekshirilgan pul baholari (katalog tekshirilgan 2026-11-23)   | Cloudflare hisobi va API hisob ma'lumotlari                           |
+| **Gemini**         | Gemini Flash oilasi                                                                             | O'zgaruvchan project/model stavkalari chegaralari; sarlavhaga qat'iy oylik token granti kiritilmagan                      | Google AI Studio API kaliti; loyihaning faol chegaralarini tekshiring |
+| **Groq**           | Llama, GPT-OSS va Qwen modellari                                                                | Tekshiruvdan o'tgan pul hisoblari ~ 24M tokens/month (har bir model uchun 4 ta kattalik, katalog tekshirilgan 2026-11-23) | Groq API kaliti; tarif cheklovlari qo'llaniladi                       |
 
 ### Ro'yxatdan o'tish uchun grantlar va provayderga xos kreditlar
 
@@ -38,7 +37,7 @@ Ushbu provayderlar o'zlarining muvofiqlik qoidalariga muvofiq ro'yxatdan o'tish 
 | Provayder     | Bepul kreditlar                                                                                      | Modellar                   | Qanday qilib olish mumkin                                             |
 | ------------- | ---------------------------------------------------------------------------------------------------- | -------------------------- | --------------------------------------------------------------------- |
 | **Cerebras**  | Bir martalik 5 dollarlik reklama krediti; 30 kundan keyin tugaydi                                    | Joriy xulosalar katalogi   | Hisob va yaroqli to'lov usuli                                         |
-| **DeepSeek**  | 5 million bepul tokenlar                                                                             | DeepSeek V4                | platform.deepseek.com saytida ro'yxatdan o'ting                       |
+| **DeepSeek**  | 5 million bepul tokenlar                                                                             | DeepSeek V4                | Platform.deepseek.com saytida ro'yxatdan o'ting                       |
 | **LongCat**   | 10M-token bir martalik grant                                                                         | LongCat 2.0                | API kaliti + KYC; grantdan so'ng to'lash                              |
 | **Vertex AI** | 300 dollarlik ro'yxatdan o'tish krediti byudjet modelida ~ 300 million token sifatida taqdim etiladi | Gemini va hamkor modellari | Google Cloud hisobi; hisob-kitob va muvofiqlik qoidalari qo'llaniladi |
 
@@ -46,12 +45,12 @@ Ushbu provayderlar o'zlarining muvofiqlik qoidalariga muvofiq ro'yxatdan o'tish 
 
 Bu provayderlar bor** bepul qatlamlar** maxsus chegaralar bilan:
 
-| Provayder                     | Bepul chegara                                                                                   | Modellar                                 | Eng yaxshi uchun |
-| ----------------------------- | ----------------------------------------------------------------------------------------------- | ---------------------------------------- | ---------------- |
+| Provayder                     | Bepul chegara                                                                                   | Modellar                                 | Eng yaxshisi uchun |
+| ----------------------------- | ----------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------ |
 | **GitHub modellari**          | Auditdan o'tgan umumiy hovuz taxminlari ~ 18M tokens/month                                      | Keng modelni baholash                    |
 | **Quchoqlashgan yuz**         | Kichik takrorlanadigan oylik hovuz                                                              | Tajribalar va modellarning xilma-xilligi |
 | **OpenRouter bepul modellar** | Umumiy so'rovlar cheklangan hovuz; ixtiyoriy bir martalik to'ldirish takroriy nafaqani oshiradi | Keng zaxira katalogi                     |
-| **AI O'rda**                  | Kalitsiz jamoa qobiliyati; mavjudligi farq qiladi                                               | Oportunistik taqsimlangan xulosa         |
+| **AI O'rda**                  | Kalitsiz jamoa qobiliyati; mavjudligi farq qiladi                                               | Opportunistik taqsimlangan xulosa        |
 
 ---
 
